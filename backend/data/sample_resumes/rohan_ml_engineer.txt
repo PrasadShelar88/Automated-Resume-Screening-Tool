@@ -1,0 +1,7 @@
+Rohan Mehta
+Email: rohan.mehta@example.com | Phone: +91 9988776655
+
+Machine Learning Engineer with 3 years of experience in NLP, Python automation and REST API development.
+Skills: Python, Pandas, NumPy, Scikit-learn, Machine Learning, NLP, SQL, FastAPI, Docker, Git, Data Analysis.
+Projects: Phishing detection dashboard, customer churn prediction, automated resume screening.
+Education: B.E. Computer Engineering.

@@ -1,0 +1,7 @@
+Neha Patil
+Email: neha.patil@example.com | Phone: +91 9123456789
+
+Frontend Developer with 1.5 years of experience building responsive dashboards.
+Skills: HTML, CSS, JavaScript, React, Tailwind, Git, API Integration.
+Projects: Weather alert app, portfolio website, e-commerce UI.
+Education: B.Tech Information Technology.
